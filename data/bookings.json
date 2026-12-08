@@ -1,1 +1,16 @@
-[]
+[ {
+  "id" : 2,
+  "screeningId" : 451,
+  "seatIds" : [ 24, 25 ],
+  "bookingDate" : "2026-12-08T14:36:11.6607674"
+}, {
+  "id" : 3,
+  "screeningId" : 445,
+  "seatIds" : [ 75, 76 ],
+  "bookingDate" : "2026-12-08T14:43:38.2691815"
+}, {
+  "id" : 4,
+  "screeningId" : 445,
+  "seatIds" : [ 35, 45 ],
+  "bookingDate" : "2026-12-08T14:43:45.291526"
+} ]

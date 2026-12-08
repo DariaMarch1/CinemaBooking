@@ -23,6 +23,8 @@ import org.example.util.ScreenManager;
 import java.io.IOException;
 import java.time.format.DateTimeFormatter;
 import java.util.List;
+import java.util.Map;
+import java.util.TreeMap;
 
 public class MyBookingsController {
 
@@ -42,6 +44,7 @@ public class MyBookingsController {
     private void loadBookings() {
 
         bookingsContainer.getChildren().clear();
+        bookingsContainer.setSpacing(15);
 
         try {
             List<Booking> bookings = bookingService.getAllBookings();
@@ -148,13 +151,28 @@ public class MyBookingsController {
 
                 List<Integer> seatIds = booking.getSeatIds();
 
+                Map<Integer, StringBuilder> seatsByRow = new TreeMap<>();
+
                 for (Integer seatId : seatIds) {
 
                     int row = (seatId - 1) / 10 + 1;
                     int seatNumber = (seatId - 1) % 10 + 1;
 
+                    StringBuilder numbers = seatsByRow.computeIfAbsent(
+                            row, key -> new StringBuilder()
+                    );
+
+                    if (numbers.length() > 0) {
+                        numbers.append(", ");
+                    }
+
+                    numbers.append(seatNumber);
+                }
+
+                for (Map.Entry<Integer, StringBuilder> entry : seatsByRow.entrySet()) {
+
                     Label seatLabel = new Label(
-                            row + " ряд, место " + seatNumber
+                            entry.getKey() + " ряд, место: " + entry.getValue()
                     );
 
                     seatLabel.setStyle(

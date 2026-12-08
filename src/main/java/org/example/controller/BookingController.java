@@ -8,6 +8,7 @@ import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
 
 import org.example.model.Screening;
+import org.example.model.Booking;
 import org.example.model.Seat;
 import org.example.model.Movie;
 import org.example.service.BookingService;
@@ -201,7 +202,7 @@ public class BookingController {
         try {
 
             // Создаём одну бронь на все выбранные места
-            bookingService.createBooking(screeningId, seatIds);
+            Booking booking = bookingService.createBooking(screeningId, seatIds);
 
             Alert alert = new Alert(Alert.AlertType.INFORMATION);
 
@@ -209,7 +210,7 @@ public class BookingController {
             alert.setHeaderText("Билеты успешно забронированы");
 
             alert.setContentText(
-                    "Номер брони: " +
+                    "Номер брони: " + booking.getId() +
                             "\nКоличество билетов: " + bookedCount +
                             "\n\nЗабронированные места:\n" + seatInfo
             );

@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "title": "Одиссея",
+    "genre": "Фэнтези, боевик, приключения",
+    "rating": "18+",
+    "poster": "/images/posters/the_odyssey_.jpg",
+    "duration": 173
+  },
+  {
+    "id": 2,
+    "title": "Обитель зла",
+    "genre": "Ужасы, боевик, комедия",
+    "rating": "18+",
+    "poster": "/images/posters/resident_evil_.jpg",
+    "duration": 94
+  },
+  {
+    "id": 3,
+    "title": "Закулисье реальности",
+    "genre": "Ужасы",
+    "rating": "18+",
+    "poster": "/images/posters/backrooms_.jpg",
+    "duration": 110
+  },
+  {
+    "id": 4,
+    "title": "Гарри Поттер",
+    "genre": "Фэнтези, приключение, семейный",
+    "rating": "12+",
+    "poster": "/images/posters/harry_potter_.jpg",
+    "duration": 152
+  },
+  {
+    "id": 5,
+    "title": "Ходячий замок",
+    "genre": "Мультфильм, фэнтези, мелодрама, приключения",
+    "rating": "6+",
+    "poster": "/images/posters/howl's_moving_castle_.jpg",
+    "duration": 119
+  },
+  {
+    "id": 6,
+    "title": "Голодные игры: И вспыхнет пламя",
+    "genre": "Фантастика, боевик, триллер, приключения",
+    "rating": "18+",
+    "poster": "/images/posters/the_hunter_game_.jpg",
+    "duration": 146
+  },
+  {
+    "id": 7,
+    "title": "Титаник",
+    "genre": "Мелодрама, триллер, драма",
+    "rating": "12+",
+    "poster": "/images/posters/titanic.jpg",
+    "duration": 194
+  },
+  {
+    "id": 8,
+    "title": "Дюна",
+    "genre": "Фантастика, боевик, драма, приключения",
+    "rating": "18+",
+    "poster": "/images/posters/dune_.jpg",
+    "duration": 155
+  }
+
+]

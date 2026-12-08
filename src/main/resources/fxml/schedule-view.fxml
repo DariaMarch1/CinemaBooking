@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.ScrollPane?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.controller.ScheduleController"
+            styleClass="main-root">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="20">
+            <padding>
+                <Insets top="20" right="40" bottom="20" left="40"/>
+            </padding>
+            <Button text="← Назад" onAction="#goBack"/>
+            <Label text="Расписание сеансов" styleClass="title-label"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="20">
+            <padding>
+                <Insets top="30" right="40" bottom="30" left="40"/>
+            </padding>
+
+            <Label text="Выберите кинотеатр и дату"
+                   styleClass="subtitle-label"/>
+
+            <HBox spacing="15" alignment="CENTER_LEFT">
+                <ComboBox fx:id="cinemaComboBox"
+                          promptText="Кинотеатр"
+                          prefWidth="250"/>
+                <DatePicker fx:id="datePicker"/>
+            </HBox>
+
+            <ScrollPane fitToWidth="true"
+                        fitToHeight="false"
+                        prefHeight="450"
+                        VBox.vgrow="ALWAYS"
+                        styleClass="schedule-scroll">
+                <content>
+                    <VBox fx:id="scheduleContainer" spacing="12"/>
+                </content>
+            </ScrollPane>
+        </VBox>
+    </center>
+</BorderPane>

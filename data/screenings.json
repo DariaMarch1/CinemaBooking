@@ -1,0 +1,3257 @@
+[ {
+  "id" : 38,
+  "movieId" : 1,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2026-12-10",
+  "startTime" : "10:00:00",
+  "duration" : 173
+}, {
+  "id" : 39,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2026-12-10",
+  "startTime" : "13:08:00",
+  "duration" : 94
+}, {
+  "id" : 40,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2026-12-10",
+  "startTime" : "14:57:00",
+  "duration" : 110
+}, {
+  "id" : 41,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2026-12-10",
+  "startTime" : "17:02:00",
+  "duration" : 152
+}, {
+  "id" : 42,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2026-12-10",
+  "startTime" : "19:49:00",
+  "duration" : 119
+}, {
+  "id" : 43,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2026-12-10",
+  "startTime" : "22:03:00",
+  "duration" : 146
+}, {
+  "id" : 44,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2026-12-10",
+  "startTime" : "10:00:00",
+  "duration" : 94
+}, {
+  "id" : 45,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2026-12-10",
+  "startTime" : "11:49:00",
+  "duration" : 110
+}, {
+  "id" : 46,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2026-12-10",
+  "startTime" : "13:54:00",
+  "duration" : 152
+}, {
+  "id" : 47,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2026-12-10",
+  "startTime" : "16:41:00",
+  "duration" : 119
+}, {
+  "id" : 48,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2026-12-10",
+  "startTime" : "18:55:00",
+  "duration" : 146
+}, {
+  "id" : 49,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2026-12-10",
+  "startTime" : "21:36:00",
+  "duration" : 194
+}, {
+  "id" : 50,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2026-12-10",
+  "startTime" : "10:00:00",
+  "duration" : 110
+}, {
+  "id" : 51,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2026-12-10",
+  "startTime" : "12:05:00",
+  "duration" : 152
+}, {
+  "id" : 52,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2026-12-10",
+  "startTime" : "14:52:00",
+  "duration" : 119
+}, {
+  "id" : 53,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2026-12-10",
+  "startTime" : "17:06:00",
+  "duration" : 146
+}, {
+  "id" : 54,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2026-12-10",
+  "startTime" : "19:47:00",
+  "duration" : 194
+}, {
+  "id" : 55,
+  "movieId" : 4,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2026-12-10",
+  "startTime" : "10:00:00",
+  "duration" : 152
+}, {
+  "id" : 56,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2026-12-10",
+  "startTime" : "12:47:00",
+  "duration" : 119
+}, {
+  "id" : 57,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2026-12-10",
+  "startTime" : "15:01:00",
+  "duration" : 146
+}, {
+  "id" : 58,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2026-12-10",
+  "startTime" : "17:42:00",
+  "duration" : 194
+}, {
+  "id" : 59,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2026-12-10",
+  "startTime" : "21:11:00",
+  "duration" : 155
+}, {
+  "id" : 60,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2026-12-10",
+  "startTime" : "10:00:00",
+  "duration" : 119
+}, {
+  "id" : 61,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2026-12-10",
+  "startTime" : "12:14:00",
+  "duration" : 146
+}, {
+  "id" : 62,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2026-12-10",
+  "startTime" : "14:55:00",
+  "duration" : 194
+}, {
+  "id" : 63,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2026-12-10",
+  "startTime" : "18:24:00",
+  "duration" : 155
+}, {
+  "id" : 64,
+  "movieId" : 1,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2026-12-10",
+  "startTime" : "21:14:00",
+  "duration" : 173
+}, {
+  "id" : 65,
+  "movieId" : 6,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2026-12-10",
+  "startTime" : "10:00:00",
+  "duration" : 146
+}, {
+  "id" : 66,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2026-12-10",
+  "startTime" : "12:41:00",
+  "duration" : 194
+}, {
+  "id" : 67,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2026-12-10",
+  "startTime" : "16:10:00",
+  "duration" : 155
+}, {
+  "id" : 68,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2026-12-10",
+  "startTime" : "19:00:00",
+  "duration" : 173
+}, {
+  "id" : 69,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2026-12-10",
+  "startTime" : "22:08:00",
+  "duration" : 94
+}, {
+  "id" : 70,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2026-12-10",
+  "startTime" : "10:00:00",
+  "duration" : 194
+}, {
+  "id" : 71,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2026-12-10",
+  "startTime" : "13:29:00",
+  "duration" : 155
+}, {
+  "id" : 72,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2026-12-10",
+  "startTime" : "16:19:00",
+  "duration" : 173
+}, {
+  "id" : 73,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2026-12-10",
+  "startTime" : "19:27:00",
+  "duration" : 94
+}, {
+  "id" : 74,
+  "movieId" : 3,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2026-12-10",
+  "startTime" : "21:16:00",
+  "duration" : 110
+}, {
+  "id" : 112,
+  "movieId" : 1,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-10",
+  "startTime" : "10:00:00",
+  "duration" : 173
+}, {
+  "id" : 113,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-10",
+  "startTime" : "13:08:00",
+  "duration" : 94
+}, {
+  "id" : 114,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-10",
+  "startTime" : "14:57:00",
+  "duration" : 110
+}, {
+  "id" : 115,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-10",
+  "startTime" : "17:02:00",
+  "duration" : 152
+}, {
+  "id" : 116,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-10",
+  "startTime" : "19:49:00",
+  "duration" : 119
+}, {
+  "id" : 117,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-10",
+  "startTime" : "22:03:00",
+  "duration" : 146
+}, {
+  "id" : 118,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-10",
+  "startTime" : "10:00:00",
+  "duration" : 94
+}, {
+  "id" : 119,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-10",
+  "startTime" : "11:49:00",
+  "duration" : 110
+}, {
+  "id" : 120,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-10",
+  "startTime" : "13:54:00",
+  "duration" : 152
+}, {
+  "id" : 121,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-10",
+  "startTime" : "16:41:00",
+  "duration" : 119
+}, {
+  "id" : 122,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-10",
+  "startTime" : "18:55:00",
+  "duration" : 146
+}, {
+  "id" : 123,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-10",
+  "startTime" : "21:36:00",
+  "duration" : 194
+}, {
+  "id" : 124,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-10",
+  "startTime" : "10:00:00",
+  "duration" : 110
+}, {
+  "id" : 125,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-10",
+  "startTime" : "12:05:00",
+  "duration" : 152
+}, {
+  "id" : 126,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-10",
+  "startTime" : "14:52:00",
+  "duration" : 119
+}, {
+  "id" : 127,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-10",
+  "startTime" : "17:06:00",
+  "duration" : 146
+}, {
+  "id" : 128,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-10",
+  "startTime" : "19:47:00",
+  "duration" : 194
+}, {
+  "id" : 129,
+  "movieId" : 4,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-10",
+  "startTime" : "10:00:00",
+  "duration" : 152
+}, {
+  "id" : 130,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-10",
+  "startTime" : "12:47:00",
+  "duration" : 119
+}, {
+  "id" : 131,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-10",
+  "startTime" : "15:01:00",
+  "duration" : 146
+}, {
+  "id" : 132,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-10",
+  "startTime" : "17:42:00",
+  "duration" : 194
+}, {
+  "id" : 133,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-10",
+  "startTime" : "21:11:00",
+  "duration" : 155
+}, {
+  "id" : 134,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-10",
+  "startTime" : "10:00:00",
+  "duration" : 119
+}, {
+  "id" : 135,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-10",
+  "startTime" : "12:14:00",
+  "duration" : 146
+}, {
+  "id" : 136,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-10",
+  "startTime" : "14:55:00",
+  "duration" : 194
+}, {
+  "id" : 137,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-10",
+  "startTime" : "18:24:00",
+  "duration" : 155
+}, {
+  "id" : 138,
+  "movieId" : 1,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-10",
+  "startTime" : "21:14:00",
+  "duration" : 173
+}, {
+  "id" : 139,
+  "movieId" : 6,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-10",
+  "startTime" : "10:00:00",
+  "duration" : 146
+}, {
+  "id" : 140,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-10",
+  "startTime" : "12:41:00",
+  "duration" : 194
+}, {
+  "id" : 141,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-10",
+  "startTime" : "16:10:00",
+  "duration" : 155
+}, {
+  "id" : 142,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-10",
+  "startTime" : "19:00:00",
+  "duration" : 173
+}, {
+  "id" : 143,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-10",
+  "startTime" : "22:08:00",
+  "duration" : 94
+}, {
+  "id" : 144,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-10",
+  "startTime" : "10:00:00",
+  "duration" : 194
+}, {
+  "id" : 145,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-10",
+  "startTime" : "13:29:00",
+  "duration" : 155
+}, {
+  "id" : 146,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-10",
+  "startTime" : "16:19:00",
+  "duration" : 173
+}, {
+  "id" : 147,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-10",
+  "startTime" : "19:27:00",
+  "duration" : 94
+}, {
+  "id" : 148,
+  "movieId" : 3,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-10",
+  "startTime" : "21:16:00",
+  "duration" : 110
+}, {
+  "id" : 149,
+  "movieId" : 1,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-20",
+  "startTime" : "10:00:00",
+  "duration" : 173
+}, {
+  "id" : 150,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-20",
+  "startTime" : "13:08:00",
+  "duration" : 94
+}, {
+  "id" : 151,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-20",
+  "startTime" : "14:57:00",
+  "duration" : 110
+}, {
+  "id" : 152,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-20",
+  "startTime" : "17:02:00",
+  "duration" : 152
+}, {
+  "id" : 153,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-20",
+  "startTime" : "19:49:00",
+  "duration" : 119
+}, {
+  "id" : 154,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-20",
+  "startTime" : "22:03:00",
+  "duration" : 146
+}, {
+  "id" : 155,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-20",
+  "startTime" : "10:00:00",
+  "duration" : 94
+}, {
+  "id" : 156,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-20",
+  "startTime" : "11:49:00",
+  "duration" : 110
+}, {
+  "id" : 157,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-20",
+  "startTime" : "13:54:00",
+  "duration" : 152
+}, {
+  "id" : 158,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-20",
+  "startTime" : "16:41:00",
+  "duration" : 119
+}, {
+  "id" : 159,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-20",
+  "startTime" : "18:55:00",
+  "duration" : 146
+}, {
+  "id" : 160,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-20",
+  "startTime" : "21:36:00",
+  "duration" : 194
+}, {
+  "id" : 161,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-20",
+  "startTime" : "10:00:00",
+  "duration" : 110
+}, {
+  "id" : 162,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-20",
+  "startTime" : "12:05:00",
+  "duration" : 152
+}, {
+  "id" : 163,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-20",
+  "startTime" : "14:52:00",
+  "duration" : 119
+}, {
+  "id" : 164,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-20",
+  "startTime" : "17:06:00",
+  "duration" : 146
+}, {
+  "id" : 165,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-20",
+  "startTime" : "19:47:00",
+  "duration" : 194
+}, {
+  "id" : 166,
+  "movieId" : 4,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-20",
+  "startTime" : "10:00:00",
+  "duration" : 152
+}, {
+  "id" : 167,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-20",
+  "startTime" : "12:47:00",
+  "duration" : 119
+}, {
+  "id" : 168,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-20",
+  "startTime" : "15:01:00",
+  "duration" : 146
+}, {
+  "id" : 169,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-20",
+  "startTime" : "17:42:00",
+  "duration" : 194
+}, {
+  "id" : 170,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-20",
+  "startTime" : "21:11:00",
+  "duration" : 155
+}, {
+  "id" : 171,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-20",
+  "startTime" : "10:00:00",
+  "duration" : 119
+}, {
+  "id" : 172,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-20",
+  "startTime" : "12:14:00",
+  "duration" : 146
+}, {
+  "id" : 173,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-20",
+  "startTime" : "14:55:00",
+  "duration" : 194
+}, {
+  "id" : 174,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-20",
+  "startTime" : "18:24:00",
+  "duration" : 155
+}, {
+  "id" : 175,
+  "movieId" : 1,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-20",
+  "startTime" : "21:14:00",
+  "duration" : 173
+}, {
+  "id" : 176,
+  "movieId" : 6,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-20",
+  "startTime" : "10:00:00",
+  "duration" : 146
+}, {
+  "id" : 177,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-20",
+  "startTime" : "12:41:00",
+  "duration" : 194
+}, {
+  "id" : 178,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-20",
+  "startTime" : "16:10:00",
+  "duration" : 155
+}, {
+  "id" : 179,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-20",
+  "startTime" : "19:00:00",
+  "duration" : 173
+}, {
+  "id" : 180,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-20",
+  "startTime" : "22:08:00",
+  "duration" : 94
+}, {
+  "id" : 181,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-20",
+  "startTime" : "10:00:00",
+  "duration" : 194
+}, {
+  "id" : 182,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-20",
+  "startTime" : "13:29:00",
+  "duration" : 155
+}, {
+  "id" : 183,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-20",
+  "startTime" : "16:19:00",
+  "duration" : 173
+}, {
+  "id" : 184,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-20",
+  "startTime" : "19:27:00",
+  "duration" : 94
+}, {
+  "id" : 185,
+  "movieId" : 3,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-20",
+  "startTime" : "21:16:00",
+  "duration" : 110
+}, {
+  "id" : 186,
+  "movieId" : 1,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-11",
+  "startTime" : "10:00:00",
+  "duration" : 173
+}, {
+  "id" : 187,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-11",
+  "startTime" : "13:08:00",
+  "duration" : 94
+}, {
+  "id" : 188,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-11",
+  "startTime" : "14:57:00",
+  "duration" : 110
+}, {
+  "id" : 189,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-11",
+  "startTime" : "17:02:00",
+  "duration" : 152
+}, {
+  "id" : 190,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-11",
+  "startTime" : "19:49:00",
+  "duration" : 119
+}, {
+  "id" : 191,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-11",
+  "startTime" : "22:03:00",
+  "duration" : 146
+}, {
+  "id" : 192,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-11",
+  "startTime" : "10:00:00",
+  "duration" : 94
+}, {
+  "id" : 193,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-11",
+  "startTime" : "11:49:00",
+  "duration" : 110
+}, {
+  "id" : 194,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-11",
+  "startTime" : "13:54:00",
+  "duration" : 152
+}, {
+  "id" : 195,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-11",
+  "startTime" : "16:41:00",
+  "duration" : 119
+}, {
+  "id" : 196,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-11",
+  "startTime" : "18:55:00",
+  "duration" : 146
+}, {
+  "id" : 197,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-11",
+  "startTime" : "21:36:00",
+  "duration" : 194
+}, {
+  "id" : 198,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-11",
+  "startTime" : "10:00:00",
+  "duration" : 110
+}, {
+  "id" : 199,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-11",
+  "startTime" : "12:05:00",
+  "duration" : 152
+}, {
+  "id" : 200,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-11",
+  "startTime" : "14:52:00",
+  "duration" : 119
+}, {
+  "id" : 201,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-11",
+  "startTime" : "17:06:00",
+  "duration" : 146
+}, {
+  "id" : 202,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-11",
+  "startTime" : "19:47:00",
+  "duration" : 194
+}, {
+  "id" : 203,
+  "movieId" : 4,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-11",
+  "startTime" : "10:00:00",
+  "duration" : 152
+}, {
+  "id" : 204,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-11",
+  "startTime" : "12:47:00",
+  "duration" : 119
+}, {
+  "id" : 205,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-11",
+  "startTime" : "15:01:00",
+  "duration" : 146
+}, {
+  "id" : 206,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-11",
+  "startTime" : "17:42:00",
+  "duration" : 194
+}, {
+  "id" : 207,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-11",
+  "startTime" : "21:11:00",
+  "duration" : 155
+}, {
+  "id" : 208,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-11",
+  "startTime" : "10:00:00",
+  "duration" : 119
+}, {
+  "id" : 209,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-11",
+  "startTime" : "12:14:00",
+  "duration" : 146
+}, {
+  "id" : 210,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-11",
+  "startTime" : "14:55:00",
+  "duration" : 194
+}, {
+  "id" : 211,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-11",
+  "startTime" : "18:24:00",
+  "duration" : 155
+}, {
+  "id" : 212,
+  "movieId" : 1,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-11",
+  "startTime" : "21:14:00",
+  "duration" : 173
+}, {
+  "id" : 213,
+  "movieId" : 6,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-11",
+  "startTime" : "10:00:00",
+  "duration" : 146
+}, {
+  "id" : 214,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-11",
+  "startTime" : "12:41:00",
+  "duration" : 194
+}, {
+  "id" : 215,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-11",
+  "startTime" : "16:10:00",
+  "duration" : 155
+}, {
+  "id" : 216,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-11",
+  "startTime" : "19:00:00",
+  "duration" : 173
+}, {
+  "id" : 217,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-11",
+  "startTime" : "22:08:00",
+  "duration" : 94
+}, {
+  "id" : 218,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-11",
+  "startTime" : "10:00:00",
+  "duration" : 194
+}, {
+  "id" : 219,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-11",
+  "startTime" : "13:29:00",
+  "duration" : 155
+}, {
+  "id" : 220,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-11",
+  "startTime" : "16:19:00",
+  "duration" : 173
+}, {
+  "id" : 221,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-11",
+  "startTime" : "19:27:00",
+  "duration" : 94
+}, {
+  "id" : 222,
+  "movieId" : 3,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-11",
+  "startTime" : "21:16:00",
+  "duration" : 110
+}, {
+  "id" : 223,
+  "movieId" : 1,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-12",
+  "startTime" : "10:00:00",
+  "duration" : 173
+}, {
+  "id" : 224,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-12",
+  "startTime" : "13:08:00",
+  "duration" : 94
+}, {
+  "id" : 225,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-12",
+  "startTime" : "14:57:00",
+  "duration" : 110
+}, {
+  "id" : 226,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-12",
+  "startTime" : "17:02:00",
+  "duration" : 152
+}, {
+  "id" : 227,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-12",
+  "startTime" : "19:49:00",
+  "duration" : 119
+}, {
+  "id" : 228,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-12",
+  "startTime" : "22:03:00",
+  "duration" : 146
+}, {
+  "id" : 229,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-12",
+  "startTime" : "10:00:00",
+  "duration" : 94
+}, {
+  "id" : 230,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-12",
+  "startTime" : "11:49:00",
+  "duration" : 110
+}, {
+  "id" : 231,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-12",
+  "startTime" : "13:54:00",
+  "duration" : 152
+}, {
+  "id" : 232,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-12",
+  "startTime" : "16:41:00",
+  "duration" : 119
+}, {
+  "id" : 233,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-12",
+  "startTime" : "18:55:00",
+  "duration" : 146
+}, {
+  "id" : 234,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-12",
+  "startTime" : "21:36:00",
+  "duration" : 194
+}, {
+  "id" : 235,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-12",
+  "startTime" : "10:00:00",
+  "duration" : 110
+}, {
+  "id" : 236,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-12",
+  "startTime" : "12:05:00",
+  "duration" : 152
+}, {
+  "id" : 237,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-12",
+  "startTime" : "14:52:00",
+  "duration" : 119
+}, {
+  "id" : 238,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-12",
+  "startTime" : "17:06:00",
+  "duration" : 146
+}, {
+  "id" : 239,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-12",
+  "startTime" : "19:47:00",
+  "duration" : 194
+}, {
+  "id" : 240,
+  "movieId" : 4,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-12",
+  "startTime" : "10:00:00",
+  "duration" : 152
+}, {
+  "id" : 241,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-12",
+  "startTime" : "12:47:00",
+  "duration" : 119
+}, {
+  "id" : 242,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-12",
+  "startTime" : "15:01:00",
+  "duration" : 146
+}, {
+  "id" : 243,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-12",
+  "startTime" : "17:42:00",
+  "duration" : 194
+}, {
+  "id" : 244,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-12",
+  "startTime" : "21:11:00",
+  "duration" : 155
+}, {
+  "id" : 245,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-12",
+  "startTime" : "10:00:00",
+  "duration" : 119
+}, {
+  "id" : 246,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-12",
+  "startTime" : "12:14:00",
+  "duration" : 146
+}, {
+  "id" : 247,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-12",
+  "startTime" : "14:55:00",
+  "duration" : 194
+}, {
+  "id" : 248,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-12",
+  "startTime" : "18:24:00",
+  "duration" : 155
+}, {
+  "id" : 249,
+  "movieId" : 1,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-12",
+  "startTime" : "21:14:00",
+  "duration" : 173
+}, {
+  "id" : 250,
+  "movieId" : 6,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-12",
+  "startTime" : "10:00:00",
+  "duration" : 146
+}, {
+  "id" : 251,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-12",
+  "startTime" : "12:41:00",
+  "duration" : 194
+}, {
+  "id" : 252,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-12",
+  "startTime" : "16:10:00",
+  "duration" : 155
+}, {
+  "id" : 253,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-12",
+  "startTime" : "19:00:00",
+  "duration" : 173
+}, {
+  "id" : 254,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-12",
+  "startTime" : "22:08:00",
+  "duration" : 94
+}, {
+  "id" : 255,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-12",
+  "startTime" : "10:00:00",
+  "duration" : 194
+}, {
+  "id" : 256,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-12",
+  "startTime" : "13:29:00",
+  "duration" : 155
+}, {
+  "id" : 257,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-12",
+  "startTime" : "16:19:00",
+  "duration" : 173
+}, {
+  "id" : 258,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-12",
+  "startTime" : "19:27:00",
+  "duration" : 94
+}, {
+  "id" : 259,
+  "movieId" : 3,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-12",
+  "startTime" : "21:16:00",
+  "duration" : 110
+}, {
+  "id" : 260,
+  "movieId" : 1,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-13",
+  "startTime" : "10:00:00",
+  "duration" : 173
+}, {
+  "id" : 261,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-13",
+  "startTime" : "13:08:00",
+  "duration" : 94
+}, {
+  "id" : 262,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-13",
+  "startTime" : "14:57:00",
+  "duration" : 110
+}, {
+  "id" : 263,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-13",
+  "startTime" : "17:02:00",
+  "duration" : 152
+}, {
+  "id" : 264,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-13",
+  "startTime" : "19:49:00",
+  "duration" : 119
+}, {
+  "id" : 265,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-13",
+  "startTime" : "22:03:00",
+  "duration" : 146
+}, {
+  "id" : 266,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-13",
+  "startTime" : "10:00:00",
+  "duration" : 94
+}, {
+  "id" : 267,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-13",
+  "startTime" : "11:49:00",
+  "duration" : 110
+}, {
+  "id" : 268,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-13",
+  "startTime" : "13:54:00",
+  "duration" : 152
+}, {
+  "id" : 269,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-13",
+  "startTime" : "16:41:00",
+  "duration" : 119
+}, {
+  "id" : 270,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-13",
+  "startTime" : "18:55:00",
+  "duration" : 146
+}, {
+  "id" : 271,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-13",
+  "startTime" : "21:36:00",
+  "duration" : 194
+}, {
+  "id" : 272,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-13",
+  "startTime" : "10:00:00",
+  "duration" : 110
+}, {
+  "id" : 273,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-13",
+  "startTime" : "12:05:00",
+  "duration" : 152
+}, {
+  "id" : 274,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-13",
+  "startTime" : "14:52:00",
+  "duration" : 119
+}, {
+  "id" : 275,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-13",
+  "startTime" : "17:06:00",
+  "duration" : 146
+}, {
+  "id" : 276,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-13",
+  "startTime" : "19:47:00",
+  "duration" : 194
+}, {
+  "id" : 277,
+  "movieId" : 4,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-13",
+  "startTime" : "10:00:00",
+  "duration" : 152
+}, {
+  "id" : 278,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-13",
+  "startTime" : "12:47:00",
+  "duration" : 119
+}, {
+  "id" : 279,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-13",
+  "startTime" : "15:01:00",
+  "duration" : 146
+}, {
+  "id" : 280,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-13",
+  "startTime" : "17:42:00",
+  "duration" : 194
+}, {
+  "id" : 281,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-13",
+  "startTime" : "21:11:00",
+  "duration" : 155
+}, {
+  "id" : 282,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-13",
+  "startTime" : "10:00:00",
+  "duration" : 119
+}, {
+  "id" : 283,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-13",
+  "startTime" : "12:14:00",
+  "duration" : 146
+}, {
+  "id" : 284,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-13",
+  "startTime" : "14:55:00",
+  "duration" : 194
+}, {
+  "id" : 285,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-13",
+  "startTime" : "18:24:00",
+  "duration" : 155
+}, {
+  "id" : 286,
+  "movieId" : 1,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-13",
+  "startTime" : "21:14:00",
+  "duration" : 173
+}, {
+  "id" : 287,
+  "movieId" : 6,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-13",
+  "startTime" : "10:00:00",
+  "duration" : 146
+}, {
+  "id" : 288,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-13",
+  "startTime" : "12:41:00",
+  "duration" : 194
+}, {
+  "id" : 289,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-13",
+  "startTime" : "16:10:00",
+  "duration" : 155
+}, {
+  "id" : 290,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-13",
+  "startTime" : "19:00:00",
+  "duration" : 173
+}, {
+  "id" : 291,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-13",
+  "startTime" : "22:08:00",
+  "duration" : 94
+}, {
+  "id" : 292,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-13",
+  "startTime" : "10:00:00",
+  "duration" : 194
+}, {
+  "id" : 293,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-13",
+  "startTime" : "13:29:00",
+  "duration" : 155
+}, {
+  "id" : 294,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-13",
+  "startTime" : "16:19:00",
+  "duration" : 173
+}, {
+  "id" : 295,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-13",
+  "startTime" : "19:27:00",
+  "duration" : 94
+}, {
+  "id" : 296,
+  "movieId" : 3,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-13",
+  "startTime" : "21:16:00",
+  "duration" : 110
+}, {
+  "id" : 297,
+  "movieId" : 1,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-14",
+  "startTime" : "10:00:00",
+  "duration" : 173
+}, {
+  "id" : 298,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-14",
+  "startTime" : "13:08:00",
+  "duration" : 94
+}, {
+  "id" : 299,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-14",
+  "startTime" : "14:57:00",
+  "duration" : 110
+}, {
+  "id" : 300,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-14",
+  "startTime" : "17:02:00",
+  "duration" : 152
+}, {
+  "id" : 301,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-14",
+  "startTime" : "19:49:00",
+  "duration" : 119
+}, {
+  "id" : 302,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-14",
+  "startTime" : "22:03:00",
+  "duration" : 146
+}, {
+  "id" : 303,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-14",
+  "startTime" : "10:00:00",
+  "duration" : 94
+}, {
+  "id" : 304,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-14",
+  "startTime" : "11:49:00",
+  "duration" : 110
+}, {
+  "id" : 305,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-14",
+  "startTime" : "13:54:00",
+  "duration" : 152
+}, {
+  "id" : 306,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-14",
+  "startTime" : "16:41:00",
+  "duration" : 119
+}, {
+  "id" : 307,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-14",
+  "startTime" : "18:55:00",
+  "duration" : 146
+}, {
+  "id" : 308,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-14",
+  "startTime" : "21:36:00",
+  "duration" : 194
+}, {
+  "id" : 309,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-14",
+  "startTime" : "10:00:00",
+  "duration" : 110
+}, {
+  "id" : 310,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-14",
+  "startTime" : "12:05:00",
+  "duration" : 152
+}, {
+  "id" : 311,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-14",
+  "startTime" : "14:52:00",
+  "duration" : 119
+}, {
+  "id" : 312,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-14",
+  "startTime" : "17:06:00",
+  "duration" : 146
+}, {
+  "id" : 313,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-14",
+  "startTime" : "19:47:00",
+  "duration" : 194
+}, {
+  "id" : 314,
+  "movieId" : 4,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-14",
+  "startTime" : "10:00:00",
+  "duration" : 152
+}, {
+  "id" : 315,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-14",
+  "startTime" : "12:47:00",
+  "duration" : 119
+}, {
+  "id" : 316,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-14",
+  "startTime" : "15:01:00",
+  "duration" : 146
+}, {
+  "id" : 317,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-14",
+  "startTime" : "17:42:00",
+  "duration" : 194
+}, {
+  "id" : 318,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-14",
+  "startTime" : "21:11:00",
+  "duration" : 155
+}, {
+  "id" : 319,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-14",
+  "startTime" : "10:00:00",
+  "duration" : 119
+}, {
+  "id" : 320,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-14",
+  "startTime" : "12:14:00",
+  "duration" : 146
+}, {
+  "id" : 321,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-14",
+  "startTime" : "14:55:00",
+  "duration" : 194
+}, {
+  "id" : 322,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-14",
+  "startTime" : "18:24:00",
+  "duration" : 155
+}, {
+  "id" : 323,
+  "movieId" : 1,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-14",
+  "startTime" : "21:14:00",
+  "duration" : 173
+}, {
+  "id" : 324,
+  "movieId" : 6,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-14",
+  "startTime" : "10:00:00",
+  "duration" : 146
+}, {
+  "id" : 325,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-14",
+  "startTime" : "12:41:00",
+  "duration" : 194
+}, {
+  "id" : 326,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-14",
+  "startTime" : "16:10:00",
+  "duration" : 155
+}, {
+  "id" : 327,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-14",
+  "startTime" : "19:00:00",
+  "duration" : 173
+}, {
+  "id" : 328,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-14",
+  "startTime" : "22:08:00",
+  "duration" : 94
+}, {
+  "id" : 329,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-14",
+  "startTime" : "10:00:00",
+  "duration" : 194
+}, {
+  "id" : 330,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-14",
+  "startTime" : "13:29:00",
+  "duration" : 155
+}, {
+  "id" : 331,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-14",
+  "startTime" : "16:19:00",
+  "duration" : 173
+}, {
+  "id" : 332,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-14",
+  "startTime" : "19:27:00",
+  "duration" : 94
+}, {
+  "id" : 333,
+  "movieId" : 3,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-14",
+  "startTime" : "21:16:00",
+  "duration" : 110
+}, {
+  "id" : 334,
+  "movieId" : 1,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-15",
+  "startTime" : "10:00:00",
+  "duration" : 173
+}, {
+  "id" : 335,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-15",
+  "startTime" : "13:08:00",
+  "duration" : 94
+}, {
+  "id" : 336,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-15",
+  "startTime" : "14:57:00",
+  "duration" : 110
+}, {
+  "id" : 337,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-15",
+  "startTime" : "17:02:00",
+  "duration" : 152
+}, {
+  "id" : 338,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-15",
+  "startTime" : "19:49:00",
+  "duration" : 119
+}, {
+  "id" : 339,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-15",
+  "startTime" : "22:03:00",
+  "duration" : 146
+}, {
+  "id" : 340,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-15",
+  "startTime" : "10:00:00",
+  "duration" : 94
+}, {
+  "id" : 341,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-15",
+  "startTime" : "11:49:00",
+  "duration" : 110
+}, {
+  "id" : 342,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-15",
+  "startTime" : "13:54:00",
+  "duration" : 152
+}, {
+  "id" : 343,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-15",
+  "startTime" : "16:41:00",
+  "duration" : 119
+}, {
+  "id" : 344,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-15",
+  "startTime" : "18:55:00",
+  "duration" : 146
+}, {
+  "id" : 345,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-15",
+  "startTime" : "21:36:00",
+  "duration" : 194
+}, {
+  "id" : 346,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-15",
+  "startTime" : "10:00:00",
+  "duration" : 110
+}, {
+  "id" : 347,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-15",
+  "startTime" : "12:05:00",
+  "duration" : 152
+}, {
+  "id" : 348,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-15",
+  "startTime" : "14:52:00",
+  "duration" : 119
+}, {
+  "id" : 349,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-15",
+  "startTime" : "17:06:00",
+  "duration" : 146
+}, {
+  "id" : 350,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-15",
+  "startTime" : "19:47:00",
+  "duration" : 194
+}, {
+  "id" : 351,
+  "movieId" : 4,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-15",
+  "startTime" : "10:00:00",
+  "duration" : 152
+}, {
+  "id" : 352,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-15",
+  "startTime" : "12:47:00",
+  "duration" : 119
+}, {
+  "id" : 353,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-15",
+  "startTime" : "15:01:00",
+  "duration" : 146
+}, {
+  "id" : 354,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-15",
+  "startTime" : "17:42:00",
+  "duration" : 194
+}, {
+  "id" : 355,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-15",
+  "startTime" : "21:11:00",
+  "duration" : 155
+}, {
+  "id" : 356,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-15",
+  "startTime" : "10:00:00",
+  "duration" : 119
+}, {
+  "id" : 357,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-15",
+  "startTime" : "12:14:00",
+  "duration" : 146
+}, {
+  "id" : 358,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-15",
+  "startTime" : "14:55:00",
+  "duration" : 194
+}, {
+  "id" : 359,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-15",
+  "startTime" : "18:24:00",
+  "duration" : 155
+}, {
+  "id" : 360,
+  "movieId" : 1,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-15",
+  "startTime" : "21:14:00",
+  "duration" : 173
+}, {
+  "id" : 361,
+  "movieId" : 6,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-15",
+  "startTime" : "10:00:00",
+  "duration" : 146
+}, {
+  "id" : 362,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-15",
+  "startTime" : "12:41:00",
+  "duration" : 194
+}, {
+  "id" : 363,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-15",
+  "startTime" : "16:10:00",
+  "duration" : 155
+}, {
+  "id" : 364,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-15",
+  "startTime" : "19:00:00",
+  "duration" : 173
+}, {
+  "id" : 365,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-15",
+  "startTime" : "22:08:00",
+  "duration" : 94
+}, {
+  "id" : 366,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-15",
+  "startTime" : "10:00:00",
+  "duration" : 194
+}, {
+  "id" : 367,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-15",
+  "startTime" : "13:29:00",
+  "duration" : 155
+}, {
+  "id" : 368,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-15",
+  "startTime" : "16:19:00",
+  "duration" : 173
+}, {
+  "id" : 369,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-15",
+  "startTime" : "19:27:00",
+  "duration" : 94
+}, {
+  "id" : 370,
+  "movieId" : 3,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-15",
+  "startTime" : "21:16:00",
+  "duration" : 110
+}, {
+  "id" : 371,
+  "movieId" : 1,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-16",
+  "startTime" : "10:00:00",
+  "duration" : 173
+}, {
+  "id" : 372,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-16",
+  "startTime" : "13:08:00",
+  "duration" : 94
+}, {
+  "id" : 373,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-16",
+  "startTime" : "14:57:00",
+  "duration" : 110
+}, {
+  "id" : 374,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-16",
+  "startTime" : "17:02:00",
+  "duration" : 152
+}, {
+  "id" : 375,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-16",
+  "startTime" : "19:49:00",
+  "duration" : 119
+}, {
+  "id" : 376,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-16",
+  "startTime" : "22:03:00",
+  "duration" : 146
+}, {
+  "id" : 377,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-16",
+  "startTime" : "10:00:00",
+  "duration" : 94
+}, {
+  "id" : 378,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-16",
+  "startTime" : "11:49:00",
+  "duration" : 110
+}, {
+  "id" : 379,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-16",
+  "startTime" : "13:54:00",
+  "duration" : 152
+}, {
+  "id" : 380,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-16",
+  "startTime" : "16:41:00",
+  "duration" : 119
+}, {
+  "id" : 381,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-16",
+  "startTime" : "18:55:00",
+  "duration" : 146
+}, {
+  "id" : 382,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-16",
+  "startTime" : "21:36:00",
+  "duration" : 194
+}, {
+  "id" : 383,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-16",
+  "startTime" : "10:00:00",
+  "duration" : 110
+}, {
+  "id" : 384,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-16",
+  "startTime" : "12:05:00",
+  "duration" : 152
+}, {
+  "id" : 385,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-16",
+  "startTime" : "14:52:00",
+  "duration" : 119
+}, {
+  "id" : 386,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-16",
+  "startTime" : "17:06:00",
+  "duration" : 146
+}, {
+  "id" : 387,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-16",
+  "startTime" : "19:47:00",
+  "duration" : 194
+}, {
+  "id" : 388,
+  "movieId" : 4,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-16",
+  "startTime" : "10:00:00",
+  "duration" : 152
+}, {
+  "id" : 389,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-16",
+  "startTime" : "12:47:00",
+  "duration" : 119
+}, {
+  "id" : 390,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-16",
+  "startTime" : "15:01:00",
+  "duration" : 146
+}, {
+  "id" : 391,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-16",
+  "startTime" : "17:42:00",
+  "duration" : 194
+}, {
+  "id" : 392,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-16",
+  "startTime" : "21:11:00",
+  "duration" : 155
+}, {
+  "id" : 393,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-16",
+  "startTime" : "10:00:00",
+  "duration" : 119
+}, {
+  "id" : 394,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-16",
+  "startTime" : "12:14:00",
+  "duration" : 146
+}, {
+  "id" : 395,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-16",
+  "startTime" : "14:55:00",
+  "duration" : 194
+}, {
+  "id" : 396,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-16",
+  "startTime" : "18:24:00",
+  "duration" : 155
+}, {
+  "id" : 397,
+  "movieId" : 1,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-16",
+  "startTime" : "21:14:00",
+  "duration" : 173
+}, {
+  "id" : 398,
+  "movieId" : 6,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-16",
+  "startTime" : "10:00:00",
+  "duration" : 146
+}, {
+  "id" : 399,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-16",
+  "startTime" : "12:41:00",
+  "duration" : 194
+}, {
+  "id" : 400,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-16",
+  "startTime" : "16:10:00",
+  "duration" : 155
+}, {
+  "id" : 401,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-16",
+  "startTime" : "19:00:00",
+  "duration" : 173
+}, {
+  "id" : 402,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-16",
+  "startTime" : "22:08:00",
+  "duration" : 94
+}, {
+  "id" : 403,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-16",
+  "startTime" : "10:00:00",
+  "duration" : 194
+}, {
+  "id" : 404,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-16",
+  "startTime" : "13:29:00",
+  "duration" : 155
+}, {
+  "id" : 405,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-16",
+  "startTime" : "16:19:00",
+  "duration" : 173
+}, {
+  "id" : 406,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-16",
+  "startTime" : "19:27:00",
+  "duration" : 94
+}, {
+  "id" : 407,
+  "movieId" : 3,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-16",
+  "startTime" : "21:16:00",
+  "duration" : 110
+}, {
+  "id" : 408,
+  "movieId" : 1,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-09",
+  "startTime" : "10:00:00",
+  "duration" : 173
+}, {
+  "id" : 409,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-09",
+  "startTime" : "13:08:00",
+  "duration" : 94
+}, {
+  "id" : 410,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-09",
+  "startTime" : "14:57:00",
+  "duration" : 110
+}, {
+  "id" : 411,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-09",
+  "startTime" : "17:02:00",
+  "duration" : 152
+}, {
+  "id" : 412,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-09",
+  "startTime" : "19:49:00",
+  "duration" : 119
+}, {
+  "id" : 413,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2027-11-09",
+  "startTime" : "22:03:00",
+  "duration" : 146
+}, {
+  "id" : 414,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-09",
+  "startTime" : "10:00:00",
+  "duration" : 94
+}, {
+  "id" : 415,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-09",
+  "startTime" : "11:49:00",
+  "duration" : 110
+}, {
+  "id" : 416,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-09",
+  "startTime" : "13:54:00",
+  "duration" : 152
+}, {
+  "id" : 417,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-09",
+  "startTime" : "16:41:00",
+  "duration" : 119
+}, {
+  "id" : 418,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-09",
+  "startTime" : "18:55:00",
+  "duration" : 146
+}, {
+  "id" : 419,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2027-11-09",
+  "startTime" : "21:36:00",
+  "duration" : 194
+}, {
+  "id" : 420,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-09",
+  "startTime" : "10:00:00",
+  "duration" : 110
+}, {
+  "id" : 421,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-09",
+  "startTime" : "12:05:00",
+  "duration" : 152
+}, {
+  "id" : 422,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-09",
+  "startTime" : "14:52:00",
+  "duration" : 119
+}, {
+  "id" : 423,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-09",
+  "startTime" : "17:06:00",
+  "duration" : 146
+}, {
+  "id" : 424,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2027-11-09",
+  "startTime" : "19:47:00",
+  "duration" : 194
+}, {
+  "id" : 425,
+  "movieId" : 4,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-09",
+  "startTime" : "10:00:00",
+  "duration" : 152
+}, {
+  "id" : 426,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-09",
+  "startTime" : "12:47:00",
+  "duration" : 119
+}, {
+  "id" : 427,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-09",
+  "startTime" : "15:01:00",
+  "duration" : 146
+}, {
+  "id" : 428,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-09",
+  "startTime" : "17:42:00",
+  "duration" : 194
+}, {
+  "id" : 429,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2027-11-09",
+  "startTime" : "21:11:00",
+  "duration" : 155
+}, {
+  "id" : 430,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-09",
+  "startTime" : "10:00:00",
+  "duration" : 119
+}, {
+  "id" : 431,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-09",
+  "startTime" : "12:14:00",
+  "duration" : 146
+}, {
+  "id" : 432,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-09",
+  "startTime" : "14:55:00",
+  "duration" : 194
+}, {
+  "id" : 433,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-09",
+  "startTime" : "18:24:00",
+  "duration" : 155
+}, {
+  "id" : 434,
+  "movieId" : 1,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2027-11-09",
+  "startTime" : "21:14:00",
+  "duration" : 173
+}, {
+  "id" : 435,
+  "movieId" : 6,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-09",
+  "startTime" : "10:00:00",
+  "duration" : 146
+}, {
+  "id" : 436,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-09",
+  "startTime" : "12:41:00",
+  "duration" : 194
+}, {
+  "id" : 437,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-09",
+  "startTime" : "16:10:00",
+  "duration" : 155
+}, {
+  "id" : 438,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-09",
+  "startTime" : "19:00:00",
+  "duration" : 173
+}, {
+  "id" : 439,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2027-11-09",
+  "startTime" : "22:08:00",
+  "duration" : 94
+}, {
+  "id" : 440,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-09",
+  "startTime" : "10:00:00",
+  "duration" : 194
+}, {
+  "id" : 441,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-09",
+  "startTime" : "13:29:00",
+  "duration" : 155
+}, {
+  "id" : 442,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-09",
+  "startTime" : "16:19:00",
+  "duration" : 173
+}, {
+  "id" : 443,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-09",
+  "startTime" : "19:27:00",
+  "duration" : 94
+}, {
+  "id" : 444,
+  "movieId" : 3,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2027-11-09",
+  "startTime" : "21:16:00",
+  "duration" : 110
+}, {
+  "id" : 445,
+  "movieId" : 1,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2026-12-09",
+  "startTime" : "10:00:00",
+  "duration" : 173
+}, {
+  "id" : 446,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2026-12-09",
+  "startTime" : "13:08:00",
+  "duration" : 94
+}, {
+  "id" : 447,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2026-12-09",
+  "startTime" : "14:57:00",
+  "duration" : 110
+}, {
+  "id" : 448,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2026-12-09",
+  "startTime" : "17:02:00",
+  "duration" : 152
+}, {
+  "id" : 449,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2026-12-09",
+  "startTime" : "19:49:00",
+  "duration" : 119
+}, {
+  "id" : 450,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 1,
+  "date" : "2026-12-09",
+  "startTime" : "22:03:00",
+  "duration" : 146
+}, {
+  "id" : 451,
+  "movieId" : 2,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2026-12-09",
+  "startTime" : "10:00:00",
+  "duration" : 94
+}, {
+  "id" : 452,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2026-12-09",
+  "startTime" : "11:49:00",
+  "duration" : 110
+}, {
+  "id" : 453,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2026-12-09",
+  "startTime" : "13:54:00",
+  "duration" : 152
+}, {
+  "id" : 454,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2026-12-09",
+  "startTime" : "16:41:00",
+  "duration" : 119
+}, {
+  "id" : 455,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2026-12-09",
+  "startTime" : "18:55:00",
+  "duration" : 146
+}, {
+  "id" : 456,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 2,
+  "date" : "2026-12-09",
+  "startTime" : "21:36:00",
+  "duration" : 194
+}, {
+  "id" : 457,
+  "movieId" : 3,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2026-12-09",
+  "startTime" : "10:00:00",
+  "duration" : 110
+}, {
+  "id" : 458,
+  "movieId" : 4,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2026-12-09",
+  "startTime" : "12:05:00",
+  "duration" : 152
+}, {
+  "id" : 459,
+  "movieId" : 5,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2026-12-09",
+  "startTime" : "14:52:00",
+  "duration" : 119
+}, {
+  "id" : 460,
+  "movieId" : 6,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2026-12-09",
+  "startTime" : "17:06:00",
+  "duration" : 146
+}, {
+  "id" : 461,
+  "movieId" : 7,
+  "cinemaId" : 1,
+  "hallId" : 3,
+  "date" : "2026-12-09",
+  "startTime" : "19:47:00",
+  "duration" : 194
+}, {
+  "id" : 462,
+  "movieId" : 4,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2026-12-09",
+  "startTime" : "10:00:00",
+  "duration" : 152
+}, {
+  "id" : 463,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2026-12-09",
+  "startTime" : "12:47:00",
+  "duration" : 119
+}, {
+  "id" : 464,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2026-12-09",
+  "startTime" : "15:01:00",
+  "duration" : 146
+}, {
+  "id" : 465,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2026-12-09",
+  "startTime" : "17:42:00",
+  "duration" : 194
+}, {
+  "id" : 466,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 4,
+  "date" : "2026-12-09",
+  "startTime" : "21:11:00",
+  "duration" : 155
+}, {
+  "id" : 467,
+  "movieId" : 5,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2026-12-09",
+  "startTime" : "10:00:00",
+  "duration" : 119
+}, {
+  "id" : 468,
+  "movieId" : 6,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2026-12-09",
+  "startTime" : "12:14:00",
+  "duration" : 146
+}, {
+  "id" : 469,
+  "movieId" : 7,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2026-12-09",
+  "startTime" : "14:55:00",
+  "duration" : 194
+}, {
+  "id" : 470,
+  "movieId" : 8,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2026-12-09",
+  "startTime" : "18:24:00",
+  "duration" : 155
+}, {
+  "id" : 471,
+  "movieId" : 1,
+  "cinemaId" : 2,
+  "hallId" : 5,
+  "date" : "2026-12-09",
+  "startTime" : "21:14:00",
+  "duration" : 173
+}, {
+  "id" : 472,
+  "movieId" : 6,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2026-12-09",
+  "startTime" : "10:00:00",
+  "duration" : 146
+}, {
+  "id" : 473,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2026-12-09",
+  "startTime" : "12:41:00",
+  "duration" : 194
+}, {
+  "id" : 474,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2026-12-09",
+  "startTime" : "16:10:00",
+  "duration" : 155
+}, {
+  "id" : 475,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2026-12-09",
+  "startTime" : "19:00:00",
+  "duration" : 173
+}, {
+  "id" : 476,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 6,
+  "date" : "2026-12-09",
+  "startTime" : "22:08:00",
+  "duration" : 94
+}, {
+  "id" : 477,
+  "movieId" : 7,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2026-12-09",
+  "startTime" : "10:00:00",
+  "duration" : 194
+}, {
+  "id" : 478,
+  "movieId" : 8,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2026-12-09",
+  "startTime" : "13:29:00",
+  "duration" : 155
+}, {
+  "id" : 479,
+  "movieId" : 1,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2026-12-09",
+  "startTime" : "16:19:00",
+  "duration" : 173
+}, {
+  "id" : 480,
+  "movieId" : 2,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2026-12-09",
+  "startTime" : "19:27:00",
+  "duration" : 94
+}, {
+  "id" : 481,
+  "movieId" : 3,
+  "cinemaId" : 3,
+  "hallId" : 7,
+  "date" : "2026-12-09",
+  "startTime" : "21:16:00",
+  "duration" : 110
+} ]

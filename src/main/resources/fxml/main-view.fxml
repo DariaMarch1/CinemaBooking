@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.controller.MainController"
+            styleClass="main-root">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="20">
+            <padding>
+                <Insets top="20" right="40" bottom="20" left="40"/>
+            </padding>
+
+            <Label text="Иллюzion"
+                   styleClass="title-label"/>
+
+            <Button text="Выбрать сеанс"
+                    onAction="#openSchedule"/>
+
+            <Button text="Билеты"
+                    onAction="#openMyBookings"/>
+
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="25">
+            <padding>
+                <Insets top="30" right="40" bottom="30" left="40"/>
+            </padding>
+
+            <Label text="Сейчас в кино"
+                   styleClass="subtitle-label"/>
+
+            <HBox alignment="CENTER" spacing="15"
+                  maxWidth="Infinity">
+
+                <Button fx:id="prevButton"
+                        text="❮"
+                        onAction="#showPreviousMovies"
+                        styleClass="arrow-button"
+                        minWidth="45"
+                        prefWidth="45"
+                        maxWidth="45"/>
+
+                <StackPane fx:id="moviesViewport"
+                           HBox.hgrow="ALWAYS"
+                           minWidth="0"
+                           prefHeight="480"
+                           minHeight="250"
+                           maxHeight="Infinity">
+
+                    <HBox fx:id="moviesContainer"
+                          spacing="20"
+                          alignment="TOP_LEFT"/>
+
+                </StackPane>
+
+                <Button fx:id="nextButton"
+                        text="❯"
+                        onAction="#showNextMovies"
+                        styleClass="arrow-button"
+                        minWidth="45"
+                        prefWidth="45"
+                        maxWidth="45"/>
+
+            </HBox>
+        </VBox>
+    </center>
+
+</BorderPane>

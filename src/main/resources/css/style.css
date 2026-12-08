@@ -1,0 +1,129 @@
+.login-root {
+    -fx-background-color: #171923;
+}
+
+.title-label {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.subtitle-label {
+    -fx-font-size: 22px;
+    -fx-text-fill: #d6d6d6;
+}
+
+.hint-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #aaaaaa;
+}
+
+.text-field,
+.password-field {
+    -fx-background-color: #292d3e;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #aaaaaa;
+    -fx-background-radius: 8px;
+    -fx-padding: 12px;
+}
+
+.button {
+    -fx-background-color: #e63946;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 12px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #c92f3b;
+}
+
+.secondary-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-background-radius: 0;
+    -fx-padding: 8px;
+}
+
+.secondary-button:hover {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ff6b75;
+    -fx-underline: true;
+}
+
+
+/* Главный экран */
+
+.main-root {
+    -fx-background-color: #171923;
+}
+
+.main-root .title-label {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.main-root .subtitle-label {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+/* Карточки фильмов */
+
+.movie-card {
+    -fx-background-color: #292d3e;
+    -fx-background-radius: 12px;
+    -fx-padding: 15px;
+}
+
+/* Текст внутри каталога */
+
+.movie-title {
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.movie-info {
+    -fx-text-fill: #aaaaaa;
+    -fx-font-size: 14px;
+}
+
+
+.arrow-button {
+    -fx-background-color: #292d3e;
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-min-width: 45px;
+    -fx-min-height: 45px;
+    -fx-cursor: hand;
+}
+
+.arrow-button:disabled {
+    -fx-opacity: 0.3;
+}
+.schedule-scroll {
+    -fx-background-color: #1e2233;
+    -fx-background: #1e2233;
+    -fx-border-color: transparent;
+}
+
+.schedule-scroll > .viewport {
+    -fx-background-color: #1e2233;
+}
+
+.schedule-scroll .scroll-bar:vertical {
+    -fx-background-color: #1e2233;
+}
+
+.schedule-scroll .scroll-bar:vertical .thumb {
+    -fx-background-color: #555b70;
+    -fx-background-radius: 5px;
+}
+

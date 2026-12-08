@@ -21,7 +21,7 @@
 
             <Button text="← Назад" onAction="#goBack"/>
 
-            <Label text="Билеты"
+            <Label text="Мои билеты"
                    styleClass="title-label"/>
         </HBox>
     </top>

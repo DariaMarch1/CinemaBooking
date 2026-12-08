@@ -47,14 +47,15 @@ public class MainController {
 
     private static final int MAX_VISIBLE_MOVIES = 4;
     private static final double MIN_CARD_WIDTH = 160;
-    private static final double MAX_CARD_WIDTH = 320;
+    private static final double MAX_CARD_WIDTH = 380;
     private static final double CARD_SPACING = 20;
 
     @FXML
     public void initialize() {
 
         Rectangle clip = new Rectangle();
-        StackPane.setAlignment(moviesContainer, Pos.TOP_LEFT);
+        StackPane.setAlignment(moviesContainer, Pos.CENTER_LEFT);
+        moviesContainer.setAlignment(Pos.TOP_CENTER);
         clip.widthProperty().bind(moviesViewport.widthProperty());
         clip.heightProperty().bind(moviesViewport.heightProperty());
         moviesViewport.setClip(clip);
@@ -122,8 +123,15 @@ public class MainController {
 
         moviesContainer.getChildren().clear();
 
-        for (Movie movie : movies) {
-            moviesContainer.getChildren().add(createMovieCard(movie));
+        int endIndex = Math.min(
+                currentIndex + visibleMovies,
+                movies.size()
+        );
+
+        for (int i = currentIndex; i < endIndex; i++) {
+            moviesContainer.getChildren().add(
+                    createMovieCard(movies.get(i))
+            );
         }
     }
 
@@ -204,6 +212,7 @@ public class MainController {
 
         if (currentIndex > 0) {
             currentIndex--;
+            showMovies();
             updateCarousel();
         }
     }
@@ -213,26 +222,12 @@ public class MainController {
 
         if (currentIndex < movies.size() - visibleMovies) {
             currentIndex++;
+            showMovies();
             updateCarousel();
         }
     }
 
     private void updateCarousel() {
-
-        // Ширина всех видимых карточек вместе с промежутками
-        double rowWidth =
-                visibleMovies * cardWidth
-                        + (visibleMovies - 1) * CARD_SPACING;
-
-        // Центрируем ряд постеров
-        double centerOffset =
-                (moviesViewport.getWidth() - rowWidth) / 2;
-
-        // Смещаем ряд при переключении фильмов
-        double offset =
-                currentIndex * (cardWidth + CARD_SPACING);
-
-        moviesContainer.setTranslateX(centerOffset - offset);
 
         prevButton.setDisable(currentIndex == 0);
 

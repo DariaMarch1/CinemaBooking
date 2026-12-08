@@ -14,8 +14,9 @@ public class BookingApplication extends Application {
         stage.setMinWidth(1000);
         stage.setMinHeight(600);
         stage.setWidth(1280);
-        stage.setHeight(720);
+        stage.setHeight(750);
         stage.setResizable(true);
+        stage.setMaximized(false);
 
         ScreenManager.setStage(stage);
 
